@@ -1,30 +1,30 @@
 {
-  "updated_at": "2026-12-18 22:42:14",
-  "updated_at_iso": "2026-12-18T22:42:14.628572+09:00",
+  "updated_at": "2026-12-22 23:51:11",
+  "updated_at_iso": "2026-12-22T23:51:11.158209+09:00",
   "total_stocks": 20,
   "errors": 0,
   "stocks": [
     {
-      "code": "1801.T",
-      "name": "大成建設",
-      "sector": "建設",
-      "theme": "スーパーゼネコン。防災・国土強靭化の恩恵",
-      "risk": "低",
+      "code": "7013.T",
+      "name": "IHI",
+      "sector": "防衛・造船",
+      "theme": "航空エンジン、防衛、宇宙。エネルギー転換にも注目",
+      "risk": "中",
       "error": false,
-      "date": "2026-12-18",
-      "close": 12075.0,
-      "open": 12045.0,
-      "change": 175.0,
-      "change_pct": 1.47,
-      "ma5": 11740.0,
-      "ma25": 11486.6,
-      "ma75": 11755.7,
-      "rsi": 57.6,
-      "macd": 84.9,
-      "macd_signal": 21.7,
-      "bb_upper": 12172.6,
-      "bb_lower": 10714.9,
-      "vol_ratio": 1.35,
+      "date": "2026-12-22",
+      "close": 2757.5,
+      "open": 2690.0,
+      "change": 73.0,
+      "change_pct": 2.72,
+      "ma5": 2536.7,
+      "ma25": 2466.6,
+      "ma75": 2536.5,
+      "rsi": 63.1,
+      "macd": 46.8,
+      "macd_signal": 33.6,
+      "bb_upper": 2803.1,
+      "bb_lower": 2226.4,
+      "vol_ratio": 1.53,
       "signals": {
         "ma": {
           "score": 1,
@@ -33,9 +33,9 @@
           "type": "buy"
         },
         "rsi": {
-          "score": 2,
-          "label": "RSI 57.6 押し目",
-          "icon": "🎯",
+          "score": 1,
+          "label": "RSI 63.1",
+          "icon": "💪",
           "type": "buy"
         },
         "macd": {
@@ -51,9 +51,9 @@
           "type": "buy"
         },
         "vol": {
-          "score": 1,
-          "label": "1.3倍",
-          "icon": "📢",
+          "score": 2,
+          "label": "出来高1.5倍↑",
+          "icon": "🔊",
           "type": "buy"
         }
       },
@@ -70,7 +70,7 @@
         },
         {
           "label": "日足押し目 RSI 40-60圏",
-          "ok": true
+          "ok": false
         },
         {
           "label": "直近陽線 or 5MA反発確認",
@@ -83,37 +83,37 @@
       ]
     },
     {
-      "code": "6857.T",
-      "name": "アドバンテスト",
+      "code": "6506.T",
+      "name": "安川電機",
       "sector": "AI・半導体",
-      "theme": "半導体検査装置世界首位。AI半導体需要の恩恵直撃",
+      "theme": "産業用ロボット大手。フィジカルAI・エヌビディア連携",
       "risk": "中",
       "error": false,
-      "date": "2026-12-18",
-      "close": 29285.0,
-      "open": 28905.0,
-      "change": 1380.0,
-      "change_pct": 4.95,
-      "ma5": 27056.0,
-      "ma25": 27074.2,
-      "ma75": 31794.3,
-      "rsi": 53.8,
-      "macd": -708.1,
-      "macd_signal": -1077.9,
-      "bb_upper": 30027.2,
-      "bb_lower": 23851.8,
-      "vol_ratio": 1.21,
+      "date": "2026-12-22",
+      "close": 4394.0,
+      "open": 4388.0,
+      "change": -18.0,
+      "change_pct": -0.41,
+      "ma5": 4165.4,
+      "ma25": 3689.1,
+      "ma75": 4105.7,
+      "rsi": 68.1,
+      "macd": 116.5,
+      "macd_signal": 16.6,
+      "bb_upper": 4372.8,
+      "bb_lower": 3142.1,
+      "vol_ratio": 1.36,
       "signals": {
         "ma": {
-          "score": 0,
-          "label": "中立",
-          "icon": "→",
-          "type": "neutral"
+          "score": 1,
+          "label": "MA上昇中",
+          "icon": "↗",
+          "type": "buy"
         },
         "rsi": {
-          "score": 2,
-          "label": "RSI 53.8 押し目",
-          "icon": "🎯",
+          "score": 1,
+          "label": "RSI 68.1",
+          "icon": "💪",
           "type": "buy"
         },
         "macd": {
@@ -126,162 +126,6 @@
           "score": 2,
           "label": "バンドウォーク",
           "icon": "🚀",
-          "type": "buy"
-        },
-        "vol": {
-          "score": 1,
-          "label": "1.2倍",
-          "icon": "📢",
-          "type": "buy"
-        }
-      },
-      "total_score": 6,
-      "overall": {
-        "label": "強い買い",
-        "color": "#00e896",
-        "icon": "🟢🟢"
-      },
-      "checks": [
-        {
-          "label": "MA上向き＋株価がMA上",
-          "ok": false
-        },
-        {
-          "label": "日足押し目 RSI 40-60圏",
-          "ok": true
-        },
-        {
-          "label": "直近陽線 or 5MA反発確認",
-          "ok": true
-        },
-        {
-          "label": "出来高20日平均以上",
-          "ok": true
-        }
-      ]
-    },
-    {
-      "code": "6146.T",
-      "name": "ディスコ",
-      "sector": "AI・半導体",
-      "theme": "半導体切断・研磨装置で世界シェア首位級",
-      "risk": "中",
-      "error": false,
-      "date": "2026-12-18",
-      "close": 46630.0,
-      "open": 47450.0,
-      "change": -180.0,
-      "change_pct": -0.38,
-      "ma5": 45290.0,
-      "ma25": 44833.6,
-      "ma75": 50545.9,
-      "rsi": 51.8,
-      "macd": -466.0,
-      "macd_signal": -858.9,
-      "bb_upper": 48720.5,
-      "bb_lower": 40929.5,
-      "vol_ratio": 1.2,
-      "signals": {
-        "ma": {
-          "score": 2,
-          "label": "GC発生",
-          "icon": "✨",
-          "type": "buy"
-        },
-        "rsi": {
-          "score": 2,
-          "label": "RSI 51.8 押し目",
-          "icon": "🎯",
-          "type": "buy"
-        },
-        "macd": {
-          "score": 1,
-          "label": "MACD強気",
-          "icon": "🔺",
-          "type": "buy"
-        },
-        "bb": {
-          "score": 1,
-          "label": "上半分推移",
-          "icon": "📊",
-          "type": "buy"
-        },
-        "vol": {
-          "score": 0,
-          "label": "1.2倍",
-          "icon": "📊",
-          "type": "neutral"
-        }
-      },
-      "total_score": 6,
-      "overall": {
-        "label": "強い買い",
-        "color": "#00e896",
-        "icon": "🟢🟢"
-      },
-      "checks": [
-        {
-          "label": "MA上向き＋株価がMA上",
-          "ok": true
-        },
-        {
-          "label": "日足押し目 RSI 40-60圏",
-          "ok": true
-        },
-        {
-          "label": "直近陽線 or 5MA反発確認",
-          "ok": false
-        },
-        {
-          "label": "出来高20日平均以上",
-          "ok": true
-        }
-      ]
-    },
-    {
-      "code": "6861.T",
-      "name": "キーエンス",
-      "sector": "テクノロジー",
-      "theme": "FA(工場自動化)センサー最大手。高収益体質",
-      "risk": "低",
-      "error": false,
-      "date": "2026-12-18",
-      "close": 15380.0,
-      "open": 15170.0,
-      "change": 270.0,
-      "change_pct": 1.79,
-      "ma5": 14911.0,
-      "ma25": 14949.0,
-      "ma75": 15400.0,
-      "rsi": 54.1,
-      "macd": -27.7,
-      "macd_signal": -39.2,
-      "bb_upper": 15905.6,
-      "bb_lower": 14114.9,
-      "vol_ratio": 1.42,
-      "signals": {
-        "ma": {
-          "score": 0,
-          "label": "中立",
-          "icon": "→",
-          "type": "neutral"
-        },
-        "rsi": {
-          "score": 2,
-          "label": "RSI 54.1 押し目",
-          "icon": "🎯",
-          "type": "buy"
-        },
-        "macd": {
-          "score": 2,
-          "label": "GCクロス",
-          "icon": "⚡",
-          "type": "buy"
-        },
-        "bb": {
-          "score": 1,
-          "label": "上半分推移",
-          "icon": "📊",
           "type": "buy"
         },
         "vol": {
@@ -300,11 +144,89 @@
       "checks": [
         {
           "label": "MA上向き＋株価がMA上",
-          "ok": false
+          "ok": true
         },
         {
           "label": "日足押し目 RSI 40-60圏",
+          "ok": false
+        },
+        {
+          "label": "直近陽線 or 5MA反発確認",
           "ok": true
+        },
+        {
+          "label": "出来高20日平均以上",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "code": "1801.T",
+      "name": "大成建設",
+      "sector": "建設",
+      "theme": "スーパーゼネコン。防災・国土強靭化の恩恵",
+      "risk": "低",
+      "error": false,
+      "date": "2026-12-22",
+      "close": 12750.0,
+      "open": 12410.0,
+      "change": 475.0,
+      "change_pct": 3.87,
+      "ma5": 12089.0,
+      "ma25": 11509.2,
+      "ma75": 11758.3,
+      "rsi": 64.9,
+      "macd": 201.3,
+      "macd_signal": 74.9,
+      "bb_upper": 12442.3,
+      "bb_lower": 10793.7,
+      "vol_ratio": 1.2,
+      "signals": {
+        "ma": {
+          "score": 1,
+          "label": "MA上昇中",
+          "icon": "↗",
+          "type": "buy"
+        },
+        "rsi": {
+          "score": 1,
+          "label": "RSI 64.9",
+          "icon": "💪",
+          "type": "buy"
+        },
+        "macd": {
+          "score": 1,
+          "label": "MACD強気",
+          "icon": "🔺",
+          "type": "buy"
+        },
+        "bb": {
+          "score": 2,
+          "label": "バンドウォーク",
+          "icon": "🚀",
+          "type": "buy"
+        },
+        "vol": {
+          "score": 1,
+          "label": "1.2倍",
+          "icon": "📢",
+          "type": "buy"
+        }
+      },
+      "total_score": 6,
+      "overall": {
+        "label": "強い買い",
+        "color": "#00e896",
+        "icon": "🟢🟢"
+      },
+      "checks": [
+        {
+          "label": "MA上向き＋株価がMA上",
+          "ok": true
+        },
+        {
+          "label": "日足押し目 RSI 40-60圏",
+          "ok": false
         },
         {
           "label": "直近陽線 or 5MA反発確認",
@@ -323,98 +245,20 @@
       "theme": "半導体ペリクル等の機能性材料。PBR1倍割れ修正期待",
       "risk": "中",
       "error": false,
-      "date": "2026-12-18",
-      "close": 1714.0,
-      "open": 1714.0,
-      "change": 12.5,
-      "change_pct": 0.73,
-      "ma5": 1690.5,
-      "ma25": 1686.8,
-      "ma75": 1939.4,
-      "rsi": 47.9,
-      "macd": -32.8,
-      "macd_signal": -47.2,
-      "bb_upper": 1767.4,
-      "bb_lower": 1586.0,
-      "vol_ratio": 1.39,
-      "signals": {
-        "ma": {
-          "score": 2,
-          "label": "GC発生",
-          "icon": "✨",
-          "type": "buy"
-        },
-        "rsi": {
-          "score": 2,
-          "label": "RSI 47.9 押し目",
-          "icon": "🎯",
-          "type": "buy"
-        },
-        "macd": {
-          "score": 1,
-          "label": "MACD強気",
-          "icon": "🔺",
-          "type": "buy"
-        },
-        "bb": {
-          "score": 1,
-          "label": "上半分推移",
-          "icon": "📊",
-          "type": "buy"
-        },
-        "vol": {
-          "score": 0,
-          "label": "1.4倍",
-          "icon": "📊",
-          "type": "neutral"
-        }
-      },
-      "total_score": 6,
-      "overall": {
-        "label": "強い買い",
-        "color": "#00e896",
-        "icon": "🟢🟢"
-      },
-      "checks": [
-        {
-          "label": "MA上向き＋株価がMA上",
-          "ok": true
-        },
-        {
-          "label": "日足押し目 RSI 40-60圏",
-          "ok": true
-        },
-        {
-          "label": "直近陽線 or 5MA反発確認",
-          "ok": false
-        },
-        {
-          "label": "出来高20日平均以上",
-          "ok": true
-        }
-      ]
-    },
-    {
-      "code": "6954.T",
-      "name": "ファナック",
-      "sector": "内需・FA",
-      "theme": "CNC・ロボット世界首位。フィジカルAI本命",
-      "risk": "中",
-      "error": false,
-      "date": "2026-12-18",
-      "close": 5777.0,
-      "open": 5800.0,
-      "change": 65.0,
-      "change_pct": 1.14,
-      "ma5": 5611.4,
-      "ma25": 5455.9,
-      "ma75": 5702.4,
-      "rsi": 57.3,
-      "macd": 30.5,
-      "macd_signal": -5.2,
-      "bb_upper": 5898.5,
-      "bb_lower": 5075.9,
-      "vol_ratio": 1.44,
+      "date": "2026-12-22",
+      "close": 1749.0,
+      "open": 1757.5,
+      "change": 5.0,
+      "change_pct": 0.29,
+      "ma5": 1717.7,
+      "ma25": 1683.6,
+      "ma75": 1929.3,
+      "rsi": 52.2,
+      "macd": -20.7,
+      "macd_signal": -38.5,
+      "bb_upper": 1773.3,
+      "bb_lower": 1609.0,
+      "vol_ratio": 1.17,
       "signals": {
         "ma": {
           "score": 1,
@@ -424,7 +268,7 @@
         },
         "rsi": {
           "score": 2,
-          "label": "RSI 57.3 押し目",
+          "label": "RSI 52.2 押し目",
           "icon": "🎯",
           "type": "buy"
         },
@@ -442,7 +286,7 @@
         },
         "vol": {
           "score": 0,
-          "label": "1.4倍",
+          "label": "1.2倍",
           "icon": "📊",
           "type": "neutral"
         }
@@ -473,26 +317,26 @@
       ]
     },
     {
-      "code": "7011.T",
-      "name": "三菱重工業",
-      "sector": "防衛・造船",
-      "theme": "防衛最大手。防衛費GDP比2%目標で長期追い風",
-      "risk": "低",
+      "code": "6857.T",
+      "name": "アドバンテスト",
+      "sector": "AI・半導体",
+      "theme": "半導体検査装置世界首位。AI半導体需要の恩恵直撃",
+      "risk": "中",
       "error": false,
-      "date": "2026-12-18",
-      "close": 3162.0,
-      "open": 3148.0,
-      "change": 73.0,
-      "change_pct": 2.36,
-      "ma5": 3067.2,
-      "ma25": 2933.5,
-      "ma75": 3407.9,
-      "rsi": 57.1,
-      "macd": -11.9,
-      "macd_signal": -53.3,
-      "bb_upper": 3259.0,
-      "bb_lower": 2629.5,
-      "vol_ratio": 1.19,
+      "date": "2026-12-22",
+      "close": 28885.0,
+      "open": 29700.0,
+      "change": -1090.0,
+      "change_pct": -3.64,
+      "ma5": 28366.0,
+      "ma25": 27116.0,
+      "ma75": 31661.0,
+      "rsi": 52.0,
+      "macd": -315.1,
+      "macd_signal": -823.6,
+      "bb_upper": 30489.1,
+      "bb_lower": 24122.9,
+      "vol_ratio": 0.79,
       "signals": {
         "ma": {
           "score": 1,
@@ -502,7 +346,7 @@
         },
         "rsi": {
           "score": 2,
-          "label": "RSI 57.1 押し目",
+          "label": "RSI 52.0 押し目",
           "icon": "🎯",
           "type": "buy"
         },
@@ -516,6 +360,318 @@
           "score": 1,
           "label": "上半分推移",
           "icon": "📊",
+          "type": "buy"
+        },
+        "vol": {
+          "score": 0,
+          "label": "0.8倍",
+          "icon": "📊",
+          "type": "neutral"
+        }
+      },
+      "total_score": 5,
+      "overall": {
+        "label": "強い買い",
+        "color": "#00e896",
+        "icon": "🟢🟢"
+      },
+      "checks": [
+        {
+          "label": "MA上向き＋株価がMA上",
+          "ok": true
+        },
+        {
+          "label": "日足押し目 RSI 40-60圏",
+          "ok": true
+        },
+        {
+          "label": "直近陽線 or 5MA反発確認",
+          "ok": false
+        },
+        {
+          "label": "出来高20日平均以上",
+          "ok": false
+        }
+      ]
+    },
+    {
+      "code": "6146.T",
+      "name": "ディスコ",
+      "sector": "AI・半導体",
+      "theme": "半導体切断・研磨装置で世界シェア首位級",
+      "risk": "中",
+      "error": false,
+      "date": "2026-12-22",
+      "close": 46310.0,
+      "open": 47000.0,
+      "change": -1280.0,
+      "change_pct": -2.69,
+      "ma5": 46414.0,
+      "ma25": 44930.8,
+      "ma75": 50236.9,
+      "rsi": 50.7,
+      "macd": -187.5,
+      "macd_signal": -627.9,
+      "bb_upper": 48974.9,
+      "bb_lower": 41465.1,
+      "vol_ratio": 0.87,
+      "signals": {
+        "ma": {
+          "score": 1,
+          "label": "MA上昇中",
+          "icon": "↗",
+          "type": "buy"
+        },
+        "rsi": {
+          "score": 2,
+          "label": "RSI 50.7 押し目",
+          "icon": "🎯",
+          "type": "buy"
+        },
+        "macd": {
+          "score": 1,
+          "label": "MACD強気",
+          "icon": "🔺",
+          "type": "buy"
+        },
+        "bb": {
+          "score": 1,
+          "label": "上半分推移",
+          "icon": "📊",
+          "type": "buy"
+        },
+        "vol": {
+          "score": 0,
+          "label": "0.9倍",
+          "icon": "📊",
+          "type": "neutral"
+        }
+      },
+      "total_score": 5,
+      "overall": {
+        "label": "強い買い",
+        "color": "#00e896",
+        "icon": "🟢🟢"
+      },
+      "checks": [
+        {
+          "label": "MA上向き＋株価がMA上",
+          "ok": true
+        },
+        {
+          "label": "日足押し目 RSI 40-60圏",
+          "ok": true
+        },
+        {
+          "label": "直近陽線 or 5MA反発確認",
+          "ok": false
+        },
+        {
+          "label": "出来高20日平均以上",
+          "ok": false
+        }
+      ]
+    },
+    {
+      "code": "8035.T",
+      "name": "東京エレクトロン",
+      "sector": "AI・半導体",
+      "theme": "半導体製造装置で国内最大手。AI投資拡大が追い風",
+      "risk": "中",
+      "error": false,
+      "date": "2026-12-22",
+      "close": 8270.0,
+      "open": 8395.0,
+      "change": -275.0,
+      "change_pct": -3.22,
+      "ma5": 8426.0,
+      "ma25": 8398.5,
+      "ma75": 9770.9,
+      "rsi": 46.1,
+      "macd": -213.0,
+      "macd_signal": -296.8,
+      "bb_upper": 9118.3,
+      "bb_lower": 7522.9,
+      "vol_ratio": 0.83,
+      "signals": {
+        "ma": {
+          "score": 2,
+          "label": "GC発生",
+          "icon": "✨",
+          "type": "buy"
+        },
+        "rsi": {
+          "score": 2,
+          "label": "RSI 46.1 押し目",
+          "icon": "🎯",
+          "type": "buy"
+        },
+        "macd": {
+          "score": 1,
+          "label": "MACD強気",
+          "icon": "🔺",
+          "type": "buy"
+        },
+        "bb": {
+          "score": 0,
+          "label": "バンド中央",
+          "icon": "⊙",
+          "type": "neutral"
+        },
+        "vol": {
+          "score": 0,
+          "label": "0.8倍",
+          "icon": "📊",
+          "type": "neutral"
+        }
+      },
+      "total_score": 5,
+      "overall": {
+        "label": "強い買い",
+        "color": "#00e896",
+        "icon": "🟢🟢"
+      },
+      "checks": [
+        {
+          "label": "MA上向き＋株価がMA上",
+          "ok": false
+        },
+        {
+          "label": "日足押し目 RSI 40-60圏",
+          "ok": true
+        },
+        {
+          "label": "直近陽線 or 5MA反発確認",
+          "ok": false
+        },
+        {
+          "label": "出来高20日平均以上",
+          "ok": false
+        }
+      ]
+    },
+    {
+      "code": "7011.T",
+      "name": "三菱重工業",
+      "sector": "防衛・造船",
+      "theme": "防衛最大手。防衛費GDP比2%目標で長期追い風",
+      "risk": "低",
+      "error": false,
+      "date": "2026-12-22",
+      "close": 3464.0,
+      "open": 3415.0,
+      "change": 54.0,
+      "change_pct": 1.58,
+      "ma5": 3235.0,
+      "ma25": 2975.7,
+      "ma75": 3394.4,
+      "rsi": 69.6,
+      "macd": 46.4,
+      "macd_signal": -21.8,
+      "bb_upper": 3417.8,
+      "bb_lower": 2604.5,
+      "vol_ratio": 1.13,
+      "signals": {
+        "ma": {
+          "score": 1,
+          "label": "MA上昇中",
+          "icon": "↗",
+          "type": "buy"
+        },
+        "rsi": {
+          "score": 1,
+          "label": "RSI 69.6",
+          "icon": "💪",
+          "type": "buy"
+        },
+        "macd": {
+          "score": 1,
+          "label": "MACD強気",
+          "icon": "🔺",
+          "type": "buy"
+        },
+        "bb": {
+          "score": 2,
+          "label": "バンドウォーク",
+          "icon": "🚀",
+          "type": "buy"
+        },
+        "vol": {
+          "score": 0,
+          "label": "1.1倍",
+          "icon": "📊",
+          "type": "neutral"
+        }
+      },
+      "total_score": 5,
+      "overall": {
+        "label": "強い買い",
+        "color": "#00e896",
+        "icon": "🟢🟢"
+      },
+      "checks": [
+        {
+          "label": "MA上向き＋株価がMA上",
+          "ok": true
+        },
+        {
+          "label": "日足押し目 RSI 40-60圏",
+          "ok": false
+        },
+        {
+          "label": "直近陽線 or 5MA反発確認",
+          "ok": true
+        },
+        {
+          "label": "出来高20日平均以上",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "code": "7012.T",
+      "name": "川崎重工業",
+      "sector": "防衛・造船",
+      "theme": "防衛装備・造船・航空エンジン。水素関連も",
+      "risk": "中",
+      "error": false,
+      "date": "2026-12-22",
+      "close": 1927.5,
+      "open": 1909.0,
+      "change": 26.5,
+      "change_pct": 1.39,
+      "ma5": 1830.9,
+      "ma25": 1723.2,
+      "ma75": 2069.9,
+      "rsi": 61.0,
+      "macd": -5.4,
+      "macd_signal": -38.4,
+      "bb_upper": 1969.9,
+      "bb_lower": 1519.2,
+      "vol_ratio": 1.16,
+      "signals": {
+        "ma": {
+          "score": 1,
+          "label": "MA上昇中",
+          "icon": "↗",
+          "type": "buy"
+        },
+        "rsi": {
+          "score": 1,
+          "label": "RSI 61.0",
+          "icon": "💪",
+          "type": "buy"
+        },
+        "macd": {
+          "score": 1,
+          "label": "MACD強気",
+          "icon": "🔺",
+          "type": "buy"
+        },
+        "bb": {
+          "score": 2,
+          "label": "バンドウォーク",
+          "icon": "🚀",
           "type": "buy"
         },
         "vol": {
@@ -538,7 +694,7 @@
         },
         {
           "label": "日足押し目 RSI 40-60圏",
-          "ok": true
+          "ok": false
         },
         {
           "label": "直近陽線 or 5MA反発確認",
@@ -551,25 +707,181 @@
       ]
     },
     {
-      "code": "7012.T",
-      "name": "川崎重工業",
-      "sector": "防衛・造船",
-      "theme": "防衛装備・造船・航空エンジン。水素関連も",
-      "risk": "中",
+      "code": "9501.T",
+      "name": "東京電力HD",
+      "sector": "エネルギー",
+      "theme": "データセンター電力需要増。原発再稼働期待",
+      "risk": "高",
       "error": false,
-      "date": "2026-12-18",
-      "close": 1786.5,
-      "open": 1790.0,
-      "change": 18.0,
-      "change_pct": 1.02,
-      "ma5": 1776.9,
-      "ma25": 1712.9,
-      "ma75": 2087.7,
-      "rsi": 47.8,
-      "macd": -30.4,
-      "macd_signal": -53.8,
-      "bb_upper": 1930.3,
-      "bb_lower": 1485.3,
+      "date": "2026-12-22",
+      "close": 482.3,
+      "open": 478.7,
+      "change": 7.9,
+      "change_pct": 1.67,
+      "ma5": 479.2,
+      "ma25": 437.1,
+      "ma75": 485.1,
+      "rsi": 62.1,
+      "macd": 7.3,
+      "macd_signal": -1.2,
+      "bb_upper": 493.2,
+      "bb_lower": 389.7,
+      "vol_ratio": 0.82,
+      "signals": {
+        "ma": {
+          "score": 1,
+          "label": "MA上昇中",
+          "icon": "↗",
+          "type": "buy"
+        },
+        "rsi": {
+          "score": 1,
+          "label": "RSI 62.1",
+          "icon": "💪",
+          "type": "buy"
+        },
+        "macd": {
+          "score": 1,
+          "label": "MACD強気",
+          "icon": "🔺",
+          "type": "buy"
+        },
+        "bb": {
+          "score": 2,
+          "label": "バンドウォーク",
+          "icon": "🚀",
+          "type": "buy"
+        },
+        "vol": {
+          "score": 0,
+          "label": "0.8倍",
+          "icon": "📊",
+          "type": "neutral"
+        }
+      },
+      "total_score": 5,
+      "overall": {
+        "label": "強い買い",
+        "color": "#00e896",
+        "icon": "🟢🟢"
+      },
+      "checks": [
+        {
+          "label": "MA上向き＋株価がMA上",
+          "ok": true
+        },
+        {
+          "label": "日足押し目 RSI 40-60圏",
+          "ok": false
+        },
+        {
+          "label": "直近陽線 or 5MA反発確認",
+          "ok": true
+        },
+        {
+          "label": "出来高20日平均以上",
+          "ok": false
+        }
+      ]
+    },
+    {
+      "code": "9984.T",
+      "name": "ソフトバンクG",
+      "sector": "テクノロジー",
+      "theme": "AI投資の中核。ARM・ビジョンファンド",
+      "risk": "高",
+      "error": false,
+      "date": "2026-12-22",
+      "close": 4429.0,
+      "open": 4485.0,
+      "change": -91.0,
+      "change_pct": -2.01,
+      "ma5": 4226.6,
+      "ma25": 3429.0,
+      "ma75": 4655.1,
+      "rsi": 64.3,
+      "macd": 127.2,
+      "macd_signal": -63.4,
+      "bb_upper": 4462.7,
+      "bb_lower": 2470.7,
+      "vol_ratio": 1.17,
+      "signals": {
+        "ma": {
+          "score": 1,
+          "label": "MA上昇中",
+          "icon": "↗",
+          "type": "buy"
+        },
+        "rsi": {
+          "score": 1,
+          "label": "RSI 64.3",
+          "icon": "💪",
+          "type": "buy"
+        },
+        "macd": {
+          "score": 1,
+          "label": "MACD強気",
+          "icon": "🔺",
+          "type": "buy"
+        },
+        "bb": {
+          "score": 2,
+          "label": "バンドウォーク",
+          "icon": "🚀",
+          "type": "buy"
+        },
+        "vol": {
+          "score": 0,
+          "label": "1.2倍",
+          "icon": "📊",
+          "type": "neutral"
+        }
+      },
+      "total_score": 5,
+      "overall": {
+        "label": "強い買い",
+        "color": "#00e896",
+        "icon": "🟢🟢"
+      },
+      "checks": [
+        {
+          "label": "MA上向き＋株価がMA上",
+          "ok": true
+        },
+        {
+          "label": "日足押し目 RSI 40-60圏",
+          "ok": false
+        },
+        {
+          "label": "直近陽線 or 5MA反発確認",
+          "ok": false
+        },
+        {
+          "label": "出来高20日平均以上",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "code": "6861.T",
+      "name": "キーエンス",
+      "sector": "テクノロジー",
+      "theme": "FA(工場自動化)センサー最大手。高収益体質",
+      "risk": "低",
+      "error": false,
+      "date": "2026-12-22",
+      "close": 15600.0,
+      "open": 15645.0,
+      "change": -5.0,
+      "change_pct": -0.03,
+      "ma5": 15236.0,
+      "ma25": 15013.0,
+      "ma75": 15373.6,
+      "rsi": 56.5,
+      "macd": 56.2,
+      "macd_signal": -10.7,
+      "bb_upper": 15953.4,
+      "bb_lower": 14310.1,
       "vol_ratio": 0.7,
       "signals": {
         "ma": {
@@ -580,7 +892,7 @@
         },
         "rsi": {
           "score": 2,
-          "label": "RSI 47.8 押し目",
+          "label": "RSI 56.5 押し目",
           "icon": "🎯",
           "type": "buy"
         },
@@ -629,26 +941,26 @@
       ]
     },
     {
-      "code": "9501.T",
-      "name": "東京電力HD",
-      "sector": "エネルギー",
-      "theme": "データセンター電力需要増。原発再稼働期待",
-      "risk": "高",
+      "code": "6954.T",
+      "name": "ファナック",
+      "sector": "内需・FA",
+      "theme": "CNC・ロボット世界首位。フィジカルAI本命",
+      "risk": "中",
       "error": false,
-      "date": "2026-12-18",
-      "close": 482.9,
-      "open": 491.3,
-      "change": -3.5,
-      "change_pct": -0.72,
-      "ma5": 468.2,
-      "ma25": 434.6,
-      "ma75": 486.5,
-      "rsi": 63.7,
-      "macd": 3.8,
-      "macd_signal": -5.6,
-      "bb_upper": 482.5,
-      "bb_lower": 387.8,
-      "vol_ratio": 1.35,
+      "date": "2026-12-22",
+      "close": 6154.0,
+      "open": 6103.0,
+      "change": 0.0,
+      "change_pct": 0.0,
+      "ma5": 5874.4,
+      "ma25": 5512.8,
+      "ma75": 5707.0,
+      "rsi": 65.9,
+      "macd": 106.4,
+      "macd_signal": 29.7,
+      "bb_upper": 6100.2,
+      "bb_lower": 5065.9,
+      "vol_ratio": 1.1,
       "signals": {
         "ma": {
           "score": 1,
@@ -658,85 +970,7 @@
         },
         "rsi": {
           "score": 1,
-          "label": "RSI 63.7",
-          "icon": "💪",
-          "type": "buy"
-        },
-        "macd": {
-          "score": 1,
-          "label": "MACD強気",
-          "icon": "🔺",
-          "type": "buy"
-        },
-        "bb": {
-          "score": 2,
-          "label": "バンドウォーク",
-          "icon": "🚀",
-          "type": "buy"
-        },
-        "vol": {
-          "score": 0,
-          "label": "1.4倍",
-          "icon": "📊",
-          "type": "neutral"
-        }
-      },
-      "total_score": 5,
-      "overall": {
-        "label": "強い買い",
-        "color": "#00e896",
-        "icon": "🟢🟢"
-      },
-      "checks": [
-        {
-          "label": "MA上向き＋株価がMA上",
-          "ok": true
-        },
-        {
-          "label": "日足押し目 RSI 40-60圏",
-          "ok": false
-        },
-        {
-          "label": "直近陽線 or 5MA反発確認",
-          "ok": false
-        },
-        {
-          "label": "出来高20日平均以上",
-          "ok": true
-        }
-      ]
-    },
-    {
-      "code": "9984.T",
-      "name": "ソフトバンクG",
-      "sector": "テクノロジー",
-      "theme": "AI投資の中核。ARM・ビジョンファンド",
-      "risk": "高",
-      "error": false,
-      "date": "2026-12-18",
-      "close": 4229.0,
-      "open": 4312.0,
-      "change": 40.0,
-      "change_pct": 0.95,
-      "ma5": 3841.6,
-      "ma25": 3349.6,
-      "ma75": 4673.8,
-      "rsi": 62.5,
-      "macd": 12.2,
-      "macd_signal": -159.1,
-      "bb_upper": 4081.1,
-      "bb_lower": 2576.5,
-      "vol_ratio": 1.14,
-      "signals": {
-        "ma": {
-          "score": 1,
-          "label": "MA上昇中",
-          "icon": "↗",
-          "type": "buy"
-        },
-        "rsi": {
-          "score": 1,
-          "label": "RSI 62.5",
+          "label": "RSI 65.9",
           "icon": "💪",
           "type": "buy"
         },
@@ -776,7 +1010,7 @@
         },
         {
           "label": "直近陽線 or 5MA反発確認",
-          "ok": false
+          "ok": true
         },
         {
           "label": "出来高20日平均以上",
@@ -785,134 +1019,56 @@
       ]
     },
     {
-      "code": "8035.T",
-      "name": "東京エレクトロン",
-      "sector": "AI・半導体",
-      "theme": "半導体製造装置で国内最大手。AI投資拡大が追い風",
+      "code": "1605.T",
+      "name": "INPEX",
+      "sector": "エネルギー",
+      "theme": "国内最大の石油・天然ガス開発。高配当",
       "risk": "中",
       "error": false,
-      "date": "2026-12-18",
-      "close": 8606.0,
-      "open": 8638.0,
-      "change": 13.0,
-      "change_pct": 0.15,
-      "ma5": 8191.4,
-      "ma25": 8456.1,
-      "ma75": 9844.9,
-      "rsi": 50.2,
-      "macd": -261.8,
-      "macd_signal": -341.2,
-      "bb_upper": 9180.5,
-      "bb_lower": 7504.7,
-      "vol_ratio": 1.09,
+      "date": "2026-12-22",
+      "close": 3326.0,
+      "open": 3360.0,
+      "change": 2.0,
+      "change_pct": 0.06,
+      "ma5": 3252.8,
+      "ma25": 3356.1,
+      "ma75": 3652.3,
+      "rsi": 44.9,
+      "macd": -78.1,
+      "macd_signal": -83.6,
+      "bb_upper": 3552.8,
+      "bb_lower": 3153.9,
+      "vol_ratio": 0.6,
       "signals": {
         "ma": {
-          "score": 0,
-          "label": "中立",
-          "icon": "→",
-          "type": "neutral"
+          "score": -1,
+          "label": "MA25割れ",
+          "icon": "↘",
+          "type": "sell"
         },
         "rsi": {
           "score": 2,
-          "label": "RSI 50.2 押し目",
+          "label": "RSI 44.9 押し目",
           "icon": "🎯",
           "type": "buy"
         },
         "macd": {
-          "score": 1,
-          "label": "MACD強気",
-          "icon": "🔺",
+          "score": 2,
+          "label": "GCクロス",
+          "icon": "⚡",
           "type": "buy"
         },
         "bb": {
-          "score": 1,
-          "label": "上半分推移",
-          "icon": "📊",
-          "type": "buy"
+          "score": 0,
+          "label": "バンド中央",
+          "icon": "⊙",
+          "type": "neutral"
         },
         "vol": {
           "score": 0,
-          "label": "1.1倍",
+          "label": "0.6倍",
           "icon": "📊",
           "type": "neutral"
-        }
-      },
-      "total_score": 4,
-      "overall": {
-        "label": "買い検討",
-        "color": "#00c97a",
-        "icon": "🟢"
-      },
-      "checks": [
-        {
-          "label": "MA上向き＋株価がMA上",
-          "ok": false
-        },
-        {
-          "label": "日足押し目 RSI 40-60圏",
-          "ok": true
-        },
-        {
-          "label": "直近陽線 or 5MA反発確認",
-          "ok": false
-        },
-        {
-          "label": "出来高20日平均以上",
-          "ok": true
-        }
-      ]
-    },
-    {
-      "code": "6506.T",
-      "name": "安川電機",
-      "sector": "AI・半導体",
-      "theme": "産業用ロボット大手。フィジカルAI・エヌビディア連携",
-      "risk": "中",
-      "error": false,
-      "date": "2026-12-18",
-      "close": 4091.0,
-      "open": 4108.0,
-      "change": 2.0,
-      "change_pct": 0.05,
-      "ma5": 3885.8,
-      "ma25": 3630.9,
-      "ma75": 4116.2,
-      "rsi": 61.5,
-      "macd": 39.2,
-      "macd_signal": -31.4,
-      "bb_upper": 4149.0,
-      "bb_lower": 3147.9,
-      "vol_ratio": 1.78,
-      "signals": {
-        "ma": {
-          "score": 1,
-          "label": "MA上昇中",
-          "icon": "↗",
-          "type": "buy"
-        },
-        "rsi": {
-          "score": 1,
-          "label": "RSI 61.5",
-          "icon": "💪",
-          "type": "buy"
-        },
-        "macd": {
-          "score": 1,
-          "label": "MACD強気",
-          "icon": "🔺",
-          "type": "buy"
-        },
-        "bb": {
-          "score": 2,
-          "label": "バンドウォーク",
-          "icon": "🚀",
-          "type": "buy"
-        },
-        "vol": {
-          "score": -2,
-          "label": "出来高1.8倍↓",
-          "icon": "🔕",
-          "type": "sell"
         }
       },
       "total_score": 3,
@@ -924,11 +1080,11 @@
       "checks": [
         {
           "label": "MA上向き＋株価がMA上",
-          "ok": true
+          "ok": false
         },
         {
           "label": "日足押し目 RSI 40-60圏",
-          "ok": false
+          "ok": true
         },
         {
           "label": "直近陽線 or 5MA反発確認",
@@ -936,41 +1092,41 @@
         },
         {
           "label": "出来高20日平均以上",
-          "ok": true
+          "ok": false
         }
       ]
     },
     {
-      "code": "8766.T",
-      "name": "東京海上HD",
-      "sector": "金融",
-      "theme": "損保最大手。保険料値上げ＋金利上昇のダブルメリット",
-      "risk": "低",
+      "code": "5401.T",
+      "name": "日本製鉄",
+      "sector": "素材",
+      "theme": "粗鋼国内首位。USスチール買収。高配当・PBR割安",
+      "risk": "中",
       "error": false,
-      "date": "2026-12-18",
-      "close": 560.8,
-      "open": 550.0,
-      "change": 12.1,
-      "change_pct": 2.21,
-      "ma5": 550.1,
-      "ma25": 583.7,
-      "ma75": 556.0,
-      "rsi": 43.7,
-      "macd": -6.5,
-      "macd_signal": -0.1,
-      "bb_upper": 625.1,
-      "bb_lower": 541.5,
-      "vol_ratio": 1.52,
+      "date": "2026-12-22",
+      "close": 695.0,
+      "open": 685.0,
+      "change": 10.8,
+      "change_pct": 1.58,
+      "ma5": 678.1,
+      "ma25": 684.7,
+      "ma75": 671.9,
+      "rsi": 57.0,
+      "macd": 0.7,
+      "macd_signal": 1.4,
+      "bb_upper": 705.3,
+      "bb_lower": 665.3,
+      "vol_ratio": 1.25,
       "signals": {
         "ma": {
-          "score": -1,
-          "label": "MA25割れ",
-          "icon": "↘",
-          "type": "sell"
+          "score": 0,
+          "label": "中立",
+          "icon": "→",
+          "type": "neutral"
         },
         "rsi": {
           "score": 2,
-          "label": "RSI 43.7 押し目",
+          "label": "RSI 57.0 押し目",
           "icon": "🎯",
           "type": "buy"
         },
@@ -981,23 +1137,23 @@
           "type": "sell"
         },
         "bb": {
-          "score": -1,
-          "label": "下半分",
-          "icon": "📉",
-          "type": "sell"
+          "score": 1,
+          "label": "上半分推移",
+          "icon": "📊",
+          "type": "buy"
         },
         "vol": {
-          "score": 2,
-          "label": "出来高1.5倍↑",
-          "icon": "🔊",
+          "score": 1,
+          "label": "1.2倍",
+          "icon": "📢",
           "type": "buy"
         }
       },
-      "total_score": 1,
+      "total_score": 3,
       "overall": {
-        "label": "やや強気",
-        "color": "#44aadd",
-        "icon": "🔵"
+        "label": "買い検討",
+        "color": "#00c97a",
+        "icon": "🟢"
       },
       "checks": [
         {
@@ -1019,26 +1175,104 @@
       ]
     },
     {
-      "code": "7013.T",
-      "name": "IHI",
-      "sector": "防衛・造船",
-      "theme": "航空エンジン、防衛、宇宙。エネルギー転換にも注目",
-      "risk": "中",
+      "code": "7203.T",
+      "name": "トヨタ自動車",
+      "sector": "自動車",
+      "theme": "世界首位。来期2ケタ増益予想。自動運転投資",
+      "risk": "低",
       "error": false,
-      "date": "2026-12-18",
-      "close": 2409.5,
-      "open": 2377.0,
-      "change": 34.0,
-      "change_pct": 1.43,
-      "ma5": 2472.8,
-      "ma25": 2434.0,
-      "ma75": 2536.2,
-      "rsi": 45.4,
-      "macd": 16.5,
-      "macd_signal": 30.3,
-      "bb_upper": 2764.8,
-      "bb_lower": 2166.1,
-      "vol_ratio": 1.16,
+      "date": "2026-12-22",
+      "close": 3573.0,
+      "open": 3490.0,
+      "change": 133.0,
+      "change_pct": 3.87,
+      "ma5": 3383.8,
+      "ma25": 3398.5,
+      "ma75": 3179.8,
+      "rsi": 63.7,
+      "macd": 32.6,
+      "macd_signal": 34.0,
+      "bb_upper": 3537.9,
+      "bb_lower": 3277.7,
+      "vol_ratio": 1.37,
+      "signals": {
+        "ma": {
+          "score": 0,
+          "label": "中立",
+          "icon": "→",
+          "type": "neutral"
+        },
+        "rsi": {
+          "score": 1,
+          "label": "RSI 63.7",
+          "icon": "💪",
+          "type": "buy"
+        },
+        "macd": {
+          "score": -1,
+          "label": "MACD弱気",
+          "icon": "▽",
+          "type": "sell"
+        },
+        "bb": {
+          "score": 2,
+          "label": "バンドウォーク",
+          "icon": "🚀",
+          "type": "buy"
+        },
+        "vol": {
+          "score": 1,
+          "label": "1.4倍",
+          "icon": "📢",
+          "type": "buy"
+        }
+      },
+      "total_score": 3,
+      "overall": {
+        "label": "買い検討",
+        "color": "#00c97a",
+        "icon": "🟢"
+      },
+      "checks": [
+        {
+          "label": "MA上向き＋株価がMA上",
+          "ok": false
+        },
+        {
+          "label": "日足押し目 RSI 40-60圏",
+          "ok": false
+        },
+        {
+          "label": "直近陽線 or 5MA反発確認",
+          "ok": true
+        },
+        {
+          "label": "出来高20日平均以上",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "code": "8316.T",
+      "name": "三井住友FG",
+      "sector": "金融",
+      "theme": "メガバンク。累進配当方針で株主還元強化",
+      "risk": "低",
+      "error": false,
+      "date": "2026-12-22",
+      "close": 2971.5,
+      "open": 2951.0,
+      "change": 30.0,
+      "change_pct": 1.02,
+      "ma5": 2903.5,
+      "ma25": 3021.6,
+      "ma75": 3209.9,
+      "rsi": 45.7,
+      "macd": -64.9,
+      "macd_signal": -61.8,
+      "bb_upper": 3229.9,
+      "bb_lower": 2794.5,
+      "vol_ratio": 0.8,
       "signals": {
         "ma": {
           "score": -1,
@@ -1048,7 +1282,7 @@
         },
         "rsi": {
           "score": 2,
-          "label": "RSI 45.4 押し目",
+          "label": "RSI 45.7 押し目",
           "icon": "🎯",
           "type": "buy"
         },
@@ -1066,7 +1300,7 @@
         },
         "vol": {
           "score": 0,
-          "label": "1.2倍",
+          "label": "0.8倍",
           "icon": "📊",
           "type": "neutral"
         }
@@ -1088,245 +1322,11 @@
         },
         {
           "label": "直近陽線 or 5MA反発確認",
-          "ok": false
+          "ok": true
         },
         {
           "label": "出来高20日平均以上",
-          "ok": true
-        }
-      ]
-    },
-    {
-      "code": "5401.T",
-      "name": "日本製鉄",
-      "sector": "素材",
-      "theme": "粗鋼国内首位。USスチール買収。高配当・PBR割安",
-      "risk": "中",
-      "error": false,
-      "date": "2026-12-18",
-      "close": 673.7,
-      "open": 667.3,
-      "change": 6.4,
-      "change_pct": 0.96,
-      "ma5": 674.5,
-      "ma25": 685.3,
-      "ma75": 671.1,
-      "rsi": 46.5,
-      "macd": -1.1,
-      "macd_signal": 2.1,
-      "bb_upper": 704.9,
-      "bb_lower": 661.5,
-      "vol_ratio": 1.28,
-      "signals": {
-        "ma": {
-          "score": -1,
-          "label": "MA25割れ",
-          "icon": "↘",
-          "type": "sell"
-        },
-        "rsi": {
-          "score": 2,
-          "label": "RSI 46.5 押し目",
-          "icon": "🎯",
-          "type": "buy"
-        },
-        "macd": {
-          "score": -1,
-          "label": "MACD弱気",
-          "icon": "▽",
-          "type": "sell"
-        },
-        "bb": {
-          "score": -1,
-          "label": "下半分",
-          "icon": "📉",
-          "type": "sell"
-        },
-        "vol": {
-          "score": 1,
-          "label": "1.3倍",
-          "icon": "📢",
-          "type": "buy"
-        }
-      },
-      "total_score": 0,
-      "overall": {
-        "label": "中立・様子見",
-        "color": "#8899aa",
-        "icon": "⚪"
-      },
-      "checks": [
-        {
-          "label": "MA上向き＋株価がMA上",
           "ok": false
-        },
-        {
-          "label": "日足押し目 RSI 40-60圏",
-          "ok": true
-        },
-        {
-          "label": "直近陽線 or 5MA反発確認",
-          "ok": false
-        },
-        {
-          "label": "出来高20日平均以上",
-          "ok": true
-        }
-      ]
-    },
-    {
-      "code": "7203.T",
-      "name": "トヨタ自動車",
-      "sector": "自動車",
-      "theme": "世界首位。来期2ケタ増益予想。自動運転投資",
-      "risk": "低",
-      "error": false,
-      "date": "2026-12-18",
-      "close": 3314.0,
-      "open": 3268.0,
-      "change": 41.0,
-      "change_pct": 1.25,
-      "ma5": 3357.0,
-      "ma25": 3391.8,
-      "ma75": 3168.5,
-      "rsi": 46.8,
-      "macd": 13.7,
-      "macd_signal": 38.4,
-      "bb_upper": 3504.3,
-      "bb_lower": 3272.3,
-      "vol_ratio": 1.22,
-      "signals": {
-        "ma": {
-          "score": -1,
-          "label": "MA25割れ",
-          "icon": "↘",
-          "type": "sell"
-        },
-        "rsi": {
-          "score": 2,
-          "label": "RSI 46.8 押し目",
-          "icon": "🎯",
-          "type": "buy"
-        },
-        "macd": {
-          "score": -1,
-          "label": "MACD弱気",
-          "icon": "▽",
-          "type": "sell"
-        },
-        "bb": {
-          "score": -1,
-          "label": "下半分",
-          "icon": "📉",
-          "type": "sell"
-        },
-        "vol": {
-          "score": 1,
-          "label": "1.2倍",
-          "icon": "📢",
-          "type": "buy"
-        }
-      },
-      "total_score": 0,
-      "overall": {
-        "label": "中立・様子見",
-        "color": "#8899aa",
-        "icon": "⚪"
-      },
-      "checks": [
-        {
-          "label": "MA上向き＋株価がMA上",
-          "ok": false
-        },
-        {
-          "label": "日足押し目 RSI 40-60圏",
-          "ok": true
-        },
-        {
-          "label": "直近陽線 or 5MA反発確認",
-          "ok": false
-        },
-        {
-          "label": "出来高20日平均以上",
-          "ok": true
-        }
-      ]
-    },
-    {
-      "code": "1928.T",
-      "name": "積水ハウス",
-      "sector": "建設",
-      "theme": "住宅大手。賃上げ・インフレ環境で内需回復期待",
-      "risk": "低",
-      "error": false,
-      "date": "2026-12-18",
-      "close": 3208.0,
-      "open": 3150.0,
-      "change": 23.0,
-      "change_pct": 0.72,
-      "ma5": 3232.8,
-      "ma25": 3404.9,
-      "ma75": 3408.5,
-      "rsi": 35.8,
-      "macd": -69.9,
-      "macd_signal": -48.9,
-      "bb_upper": 3557.0,
-      "bb_lower": 3165.0,
-      "vol_ratio": 1.74,
-      "signals": {
-        "ma": {
-          "score": -1,
-          "label": "MA25割れ",
-          "icon": "↘",
-          "type": "sell"
-        },
-        "rsi": {
-          "score": 0,
-          "label": "RSI 35.8",
-          "icon": "〜",
-          "type": "neutral"
-        },
-        "macd": {
-          "score": -1,
-          "label": "MACD弱気",
-          "icon": "▽",
-          "type": "sell"
-        },
-        "bb": {
-          "score": -2,
-          "label": "-2σ割れ",
-          "icon": "💥",
-          "type": "sell"
-        },
-        "vol": {
-          "score": 2,
-          "label": "出来高1.7倍↑",
-          "icon": "🔊",
-          "type": "buy"
-        }
-      },
-      "total_score": -2,
-      "overall": {
-        "label": "やや弱気",
-        "color": "#ff9944",
-        "icon": "🟡"
-      },
-      "checks": [
-        {
-          "label": "MA上向き＋株価がMA上",
-          "ok": false
-        },
-        {
-          "label": "日足押し目 RSI 40-60圏",
-          "ok": false
-        },
-        {
-          "label": "直近陽線 or 5MA反発確認",
-          "ok": false
-        },
-        {
-          "label": "出来高20日平均以上",
-          "ok": true
         }
       ]
     },
@@ -1337,20 +1337,20 @@
       "theme": "メガバンク最大手。金利上昇で利ざや拡大",
       "risk": "低",
       "error": false,
-      "date": "2026-12-18",
-      "close": 2997.5,
-      "open": 3055.0,
-      "change": 5.0,
-      "change_pct": 0.17,
-      "ma5": 2980.4,
-      "ma25": 3179.0,
-      "ma75": 3410.3,
-      "rsi": 37.8,
-      "macd": -94.0,
-      "macd_signal": -75.2,
-      "bb_upper": 3386.8,
-      "bb_lower": 2898.2,
-      "vol_ratio": 1.3,
+      "date": "2026-12-22",
+      "close": 3042.0,
+      "open": 3043.0,
+      "change": -4.0,
+      "change_pct": -0.13,
+      "ma5": 2999.7,
+      "ma25": 3146.9,
+      "ma75": 3394.9,
+      "rsi": 41.4,
+      "macd": -85.6,
+      "macd_signal": -79.6,
+      "bb_upper": 3384.2,
+      "bb_lower": 2891.6,
+      "vol_ratio": 0.8,
       "signals": {
         "ma": {
           "score": -1,
@@ -1359,10 +1359,10 @@
           "type": "sell"
         },
         "rsi": {
-          "score": 0,
-          "label": "RSI 37.8",
-          "icon": "〜",
-          "type": "neutral"
+          "score": 2,
+          "label": "RSI 41.4 押し目",
+          "icon": "🎯",
+          "type": "buy"
         },
         "macd": {
           "score": -1,
@@ -1378,16 +1378,16 @@
         },
         "vol": {
           "score": 0,
-          "label": "1.3倍",
+          "label": "0.8倍",
           "icon": "📊",
           "type": "neutral"
         }
       },
-      "total_score": -3,
+      "total_score": -1,
       "overall": {
-        "label": "やや弱気",
-        "color": "#ff9944",
-        "icon": "🟡"
+        "label": "中立・様子見",
+        "color": "#8899aa",
+        "icon": "⚪"
       },
       "checks": [
         {
@@ -1396,7 +1396,7 @@
         },
         {
           "label": "日足押し目 RSI 40-60圏",
-          "ok": false
+          "ok": true
         },
         {
           "label": "直近陽線 or 5MA反発確認",
@@ -1404,31 +1404,31 @@
         },
         {
           "label": "出来高20日平均以上",
-          "ok": true
+          "ok": false
         }
       ]
     },
     {
-      "code": "8316.T",
-      "name": "三井住友FG",
+      "code": "8766.T",
+      "name": "東京海上HD",
       "sector": "金融",
-      "theme": "メガバンク。累進配当方針で株主還元強化",
+      "theme": "損保最大手。保険料値上げ＋金利上昇のダブルメリット",
       "risk": "低",
       "error": false,
-      "date": "2026-12-18",
-      "close": 2899.0,
-      "open": 2937.0,
-      "change": 21.0,
-      "change_pct": 0.73,
-      "ma5": 2872.5,
-      "ma25": 3046.4,
-      "ma75": 3222.2,
-      "rsi": 39.6,
-      "macd": -75.8,
-      "macd_signal": -58.4,
-      "bb_upper": 3233.1,
-      "bb_lower": 2797.9,
-      "vol_ratio": 1.35,
+      "date": "2026-12-22",
+      "close": 580.0,
+      "open": 574.8,
+      "change": 8.7,
+      "change_pct": 1.52,
+      "ma5": 560.6,
+      "ma25": 582.0,
+      "ma75": 557.9,
+      "rsi": 52.0,
+      "macd": -4.5,
+      "macd_signal": -1.9,
+      "bb_upper": 624.8,
+      "bb_lower": 540.7,
+      "vol_ratio": 0.61,
       "signals": {
         "ma": {
           "score": -1,
@@ -1437,10 +1437,10 @@
           "type": "sell"
         },
         "rsi": {
-          "score": 0,
-          "label": "RSI 39.6",
-          "icon": "〜",
-          "type": "neutral"
+          "score": 2,
+          "label": "RSI 52.0 押し目",
+          "icon": "🎯",
+          "type": "buy"
         },
         "macd": {
           "score": -1,
@@ -1449,23 +1449,23 @@
           "type": "sell"
         },
         "bb": {
-          "score": -1,
-          "label": "下半分",
-          "icon": "📉",
-          "type": "sell"
+          "score": 0,
+          "label": "バンド中央",
+          "icon": "⊙",
+          "type": "neutral"
         },
         "vol": {
-          "score": 0,
-          "label": "1.4倍",
-          "icon": "📊",
-          "type": "neutral"
+          "score": -1,
+          "label": "出来高細い",
+          "icon": "📉",
+          "type": "warn"
         }
       },
-      "total_score": -3,
+      "total_score": -1,
       "overall": {
-        "label": "やや弱気",
-        "color": "#ff9944",
-        "icon": "🟡"
+        "label": "中立・様子見",
+        "color": "#8899aa",
+        "icon": "⚪"
       },
       "checks": [
         {
@@ -1474,39 +1474,39 @@
         },
         {
           "label": "日足押し目 RSI 40-60圏",
-          "ok": false
+          "ok": true
         },
         {
           "label": "直近陽線 or 5MA反発確認",
-          "ok": false
+          "ok": true
         },
         {
           "label": "出来高20日平均以上",
-          "ok": true
+          "ok": false
         }
       ]
     },
     {
-      "code": "1605.T",
-      "name": "INPEX",
-      "sector": "エネルギー",
-      "theme": "国内最大の石油・天然ガス開発。高配当",
-      "risk": "中",
+      "code": "1928.T",
+      "name": "積水ハウス",
+      "sector": "建設",
+      "theme": "住宅大手。賃上げ・インフレ環境で内需回復期待",
+      "risk": "低",
       "error": false,
-      "date": "2026-12-18",
-      "close": 3252.0,
-      "open": 3258.0,
-      "change": 34.0,
-      "change_pct": 1.06,
-      "ma5": 3221.4,
-      "ma25": 3382.1,
-      "ma75": 3668.1,
-      "rsi": 39.4,
-      "macd": -93.7,
-      "macd_signal": -84.9,
-      "bb_upper": 3553.4,
-      "bb_lower": 3144.9,
-      "vol_ratio": 1.24,
+      "date": "2026-12-22",
+      "close": 3231.0,
+      "open": 3212.0,
+      "change": 27.0,
+      "change_pct": 0.84,
+      "ma5": 3205.4,
+      "ma25": 3372.1,
+      "ma75": 3402.7,
+      "rsi": 38.8,
+      "macd": -70.0,
+      "macd_signal": -56.8,
+      "bb_upper": 3550.1,
+      "bb_lower": 3131.8,
+      "vol_ratio": 0.81,
       "signals": {
         "ma": {
           "score": -1,
@@ -1516,7 +1516,7 @@
         },
         "rsi": {
           "score": 0,
-          "label": "RSI 39.4",
+          "label": "RSI 38.8",
           "icon": "〜",
           "type": "neutral"
         },
@@ -1534,7 +1534,7 @@
         },
         "vol": {
           "score": 0,
-          "label": "1.2倍",
+          "label": "0.8倍",
           "icon": "📊",
           "type": "neutral"
         }
@@ -1556,11 +1556,11 @@
         },
         {
           "label": "直近陽線 or 5MA反発確認",
-          "ok": false
+          "ok": true
         },
         {
           "label": "出来高20日平均以上",
-          "ok": true
+          "ok": false
         }
       ]
     }
